@@ -6,8 +6,6 @@
 
 ## Install
 
-### NPM
-
 ```sh
 npm install gridsass-framework
 ```
