@@ -1,4 +1,4 @@
-179 kB [grid-based](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout) modular Sass framework.
+Performance-oriented [grid-based](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout) modular Sass framework.
 
 [![Build Status](https://app.travis-ci.com/madebyarne/gridsass.svg?branch=main)](https://app.travis-ci.com/madebyarne/gridsass)
 ![npm](https://img.shields.io/npm/v/gridsass-framework.svg?color=%230366d6)
