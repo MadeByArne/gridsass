@@ -12,12 +12,6 @@
 npm install gridsass-framework
 ```
 
-### Yarn
-
-```sh
-yarn add gridsass-framework
-```
-
 ## Browser Support
 
 CSS grid works in all modern browsers (See full browser compatibility on [caniuse.com](https://caniuse.com/#feat=css-grid))
