@@ -29,9 +29,7 @@
     "url": "https://github.com/madebyarne/gridsass/issues"
   },
   "devDependencies": {
-    "css-minimizer-webpack-plugin": "^8.0.0",
     "husky": "^9.1.7",
-    "mini-css-extract-plugin": "^2.6.0",
     "pretty-quick": "^4.2.2",
     "sass": "^1.56.1",
     "sass-loader": "^17.0.0",
@@ -42,9 +40,10 @@
   },
   "dependencies": {
     "cosmiconfig": "^10.0.0",
-    "css-loader": "^7.1.4",
     "lodash": "^4.17.15",
+    "node-gyp": "^13.2.0",
     "postcss": "^8.4.7",
+    "rebuild": "^0.1.2",
     "serialize-javascript": "^7.0.0",
     "terser-webpack-plugin": "^5.3.10",
     "yargs-parser": "22.0.0"
@@ -57,5 +56,8 @@
   "prettier": {
     "tabWidth": 4,
     "tabs": true
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.5.1": true
   }
 }

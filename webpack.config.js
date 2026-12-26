@@ -1,21 +1,18 @@
-const MiniCssExtractPlugin = require("mini-css-extract-plugin");
-const CssMinimizerPlugin = require("css-minimizer-webpack-plugin");
-
 module.exports = {
+    experiments: {
+        // webpack >= 5.109 defaults this to "auto", which turns native CSS off
+        // as soon as a rule with a loader matches .css — so set it explicitly.
+        css: true,
+    },
     module: {
         rules: [
             {
-                test: /.s?css$/,
-                use: [MiniCssExtractPlugin.loader, "css-loader", "sass-loader"],
+                test: /\.s?css$/i,
+                // webpack parses the CSS that sass-loader emits, injects it,
+                // extracts a per-chunk .css file, and handles *.module.scss
+                type: "css/auto",
+                use: ["sass-loader"],
             },
         ],
     },
-    optimization: {
-        minimizer: [
-            // For webpack@5 you can use the `...` syntax to extend existing minimizers (i.e. `terser-webpack-plugin`), uncomment the next line
-            // `...`,
-            new CssMinimizerPlugin(),
-        ],
-    },
-    plugins: [new MiniCssExtractPlugin()],
 };
