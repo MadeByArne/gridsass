@@ -1,12 +1,6 @@
-# Dot files
 .idea/
 .DS_Store
-
-#CodeKit
 config.codekit3
-
-#Misc
-index.html
 dist/
 node_modules/
 /.npmignore
